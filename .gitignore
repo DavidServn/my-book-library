@@ -3,6 +3,5 @@ dist/
 logs/
 *.log
 npm-debug.log*
-package-lock.json
 *.local
 .vscode/*
